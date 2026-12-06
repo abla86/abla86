@@ -96,3 +96,14 @@ The technologies listed above reflect hands-on project work, not a claim of seve
 <a href="https://github.com/abla86"><img src="https://raw.githubusercontent.com/abla86/developer-portfolio/main/assets/world-github.svg" width="31%" alt="GitHub"></a>
 
 </div>
+
+
+## AB Digital Studio
+
+I also maintain **AB Digital Studio**, an independent business for digital products, learning resources, professional tools and software projects.
+
+- [Business website](https://abandersencom.wordpress.com/)
+- [Online store](https://ab-digitalstudio.myshopify.com/)
+- [Development projects](https://github.com/abla86?tab=repositories)
+
+The business brand is being refreshed. Existing repositories, project history and the GitHub account name remain unchanged during that process.
