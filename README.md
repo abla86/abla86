@@ -4,7 +4,7 @@
 
 **Sykepleie · Lønn, personal og administrasjon · Programvareutvikling · Helseteknologi**
 
-[🌐 Interaktiv portefølje](https://abla86.github.io/developer-portfolio/) · [Prosjekter](https://abla86.github.io/developer-portfolio/projects.html) · [GitHub-repositorier](https://github.com/abla86?tab=repositories)
+[🌐 Interaktiv portefølje](https://abla86.github.io/developer-portfolio/) · [AB Digital Studio](https://abandersencom.wordpress.com/) · [Nettbutikk](https://ab-digitalstudio.myshopify.com/collections/all) · [Prosjekter](https://abla86.github.io/developer-portfolio/projects.html) · [GitHub-repositorier](https://github.com/abla86?tab=repositories)
 
 </div>
 
@@ -15,6 +15,10 @@ Jeg har en sammensatt fagbakgrunn fra sykepleie, kommunale helse- og omsorgstjen
 Parallelt utvikler jeg programvare og digitale verktøy med utgangspunkt i konkrete arbeidsprosesser og brukerbehov. Arbeidet mitt omfatter webapplikasjoner, API-er, databaser, automatisering, testing og sikker utviklingspraksis. Helsefaglig og administrativ erfaring gir meg domeneforståelse for arbeidsflyt, dokumentasjon, kvalitet, personvern og konsekvensene av digitale løsninger i praksis.
 
 **Jeg søker muligheter der denne kombinasjonen kan brukes**, særlig innen helseteknologi, digitalisering, system- og applikasjonsforvaltning, implementering, kvalitet/testing og programvareutvikling.
+
+## AB Digital Studio
+
+Jeg utvikler og publiserer digitale produkter, læringsressurser og programvare gjennom [AB Digital Studio](https://abandersencom.wordpress.com/). Produktinformasjon og kjøp håndteres i [nettbutikken](https://ab-digitalstudio.myshopify.com/collections/all). Den kommersielle produktprofilen er koblet til denne personlige porteføljen, men holdes tydelig adskilt fra dokumentasjonen av min egen kompetanse og prosjektarbeid.
 
 ## Hva jeg kan dokumentere
 
